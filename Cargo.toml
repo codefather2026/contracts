@@ -1,6 +1,7 @@
 [workspace]
 resolver = "2"
 members = [
+    "contracts/anonvote",
     "contracts/common",
     "contracts/escrow",
     "contracts/milestones",
